@@ -385,7 +385,7 @@ function showNotices() {
             return `<div class="attendance-mobile-card notice-card"><div class="card-item"><span>📘الحساب</span><strong>${item.lesson || '0'}</strong></div><div class="card-item"><span>📅 التنبيه</span><strong>${item.date || '0'}</strong></div><div style="margin-top:15px;line-height:2"><span style="color:#d32f2f;font-weight:bold">🔔 التنبيه</span><br>${item.notice || '0'}</div>${imgHtmlMobile}</div>`;
         }
 
-        let table = `<div class="table-wrapper"><table class="attendance-table"><tr><th>الحصة</th><th>التاريخ</th><th>التنبيه أو الملاحظة</th><th>الصورة المرفقة</th></tr>`;
+        let table = `<div class="table-wrapper"><table class="attendance-table"><tr><th>الحساب</th><th>التنبيه</th><th>المبلغ المستحق</th><th>الصورة المرفقة</th></tr>`;
         item.forEach(row => {
             const rowImgUrl = row.image || row.imageUrl || row.photo || "";
             const imgHtmlDesktop = rowImgUrl ? `<a href="${rowImgUrl}" target="_blank"><img src="${rowImgUrl}" alt="صورة" style="width:150px; max-height:120px; border-radius:8px; object-fit:cover; box-shadow:0 3px 10px rgba(0,0,0,0.15);"></a>` : "لا توجد صورة";
